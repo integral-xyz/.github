@@ -1,14 +1,9 @@
 {
-  "asOf": "2026-12-14",
+  "asOf": "2026-12-21",
   "timezone": "America/Toronto",
   "organization": "integral-xyz",
-  "repositoryCount": 51,
+  "repositoryCount": 58,
   "weeks": [
-    {
-      "start": "2026-09-21",
-      "end": "2026-09-27",
-      "merged": 295
-    },
     {
       "start": "2026-09-28",
       "end": "2026-10-04",
@@ -22,27 +17,27 @@
     {
       "start": "2026-10-12",
       "end": "2026-10-18",
-      "merged": 359
+      "merged": 367
     },
     {
       "start": "2026-10-19",
       "end": "2026-10-25",
-      "merged": 440
+      "merged": 442
     },
     {
       "start": "2026-10-26",
       "end": "2026-11-01",
-      "merged": 408
+      "merged": 419
     },
     {
       "start": "2026-11-02",
       "end": "2026-11-08",
-      "merged": 483
+      "merged": 489
     },
     {
       "start": "2026-11-09",
       "end": "2026-11-15",
-      "merged": 602
+      "merged": 607
     },
     {
       "start": "2026-11-16",
@@ -63,6 +58,11 @@
       "start": "2026-12-07",
       "end": "2026-12-13",
       "merged": 532
+    },
+    {
+      "start": "2026-12-14",
+      "end": "2026-12-20",
+      "merged": 457
     }
   ]
 }
