@@ -10,20 +10,20 @@ We build AI-native software that helps finance and accounting teams automate the
 
 ## Built every week.
 
-Twelve weeks of engineering momentum. **Sep 28, 2026 – Dec 20, 2026.**
+Twelve weeks of engineering momentum. **Oct 5, 2026 – Dec 27, 2026.**
 
 <picture>
   <source media="(max-width: 520px) and (prefers-color-scheme: dark)" srcset="./assets/momentum-dark-compact.svg">
   <source media="(max-width: 520px)" srcset="./assets/momentum-light-compact.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/momentum-dark.svg">
-  <img src="./assets/momentum-light.svg" alt="Weekly merged PRs: 349, 337, 367, 442, 419, 489, 607, 495, 548, 568, 532, 457. The four-week rolling average ends at 526." width="960">
+  <img src="./assets/momentum-light.svg" alt="Weekly merged PRs: 337, 367, 442, 419, 500, 607, 496, 553, 568, 532, 457, 453. The four-week rolling average ends at 503." width="960">
 </picture>
 
 | PRs merged in 12 weeks | PRs merged last week | Four-week average |
 | :--- | :--- | :--- |
-| **5,610** | **457** | **526** |
+| **5,731** | **453** | **503** |
 
-<sub>Organization-wide · Complete weeks, Toronto time · Includes all PR authors · Snapshot captured Dec 21, 2026</sub>
+<sub>Organization-wide · Complete weeks, Toronto time · Includes all PR authors · Snapshot captured Dec 28, 2026</sub>
 
 ---
 
